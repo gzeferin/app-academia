@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">App Academia</string>
+    <string name="workout_week">Semana de treino</string>
+    <string name="empty_workout">Nenhum exercício planejado.</string>
+    <string name="add_exercise">Adicionar exercício</string>
+    <string name="exercise_name">Nome do exercício</string>
+    <string name="saved_exercises">Exercícios cadastrados</string>
+    <string name="add_exercise_confirm">Adicionar</string>
+    <string name="cancel">Cancelar</string>
+    <string name="exercise_already_planned">Este exercício já está na ficha deste dia.</string>
+    <string name="exercise_save_failed">Não foi possível salvar. Tente novamente.</string>
+</resources>
